@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sandesh Baral's portfolio showcasing web development projects, skills, and experience.">
+  <title>Sandesh Baral | Web Developer Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-navbar" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Sandesh Baral<span class="text-primary"></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero section-padding" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-7 text-white reveal">
+          <p class="badge rounded-pill text-bg-primary mb-3">Available for projects</p>
+          <h1 class="display-3 fw-bold mb-3">Hi, I'm Sandesh Baral</h1>
+          <h2 class="display-6 fw-semibold text-gradient mb-4" id="typingText">Web Developer</h2>
+          <p class="lead mb-4">
+            I'm an Information Management graduate who builds websites, Android apps, and networking projects.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#projects" class="btn btn-primary btn-lg px-4">View Projects</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg px-4">Contact Me</a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center mt-5 mt-lg-0 reveal">
+          <div class="profile-card mx-auto">
+            <img src="photo/sandeshcoat.jpeg" alt="Sandesh Baral" class="profile-photo">
+            <h3 class="mt-4 mb-1">Sandesh Baral</h3>
+            <p class="text-muted mb-0">Information Management Graduate</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-padding bg-light" id="achievements">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <p class="text-primary fw-semibold text-uppercase small mb-2">My Background</p>
+          <h2 class="display-5 fw-bold">Achievements & Experience</h2>
+          <p class="text-secondary mx-auto" style="max-width: 650px;">
+            Academic accomplishments, certifications, and professional experience.
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 reveal">
+            <div class="flip-card" id="educationCard" tabindex="0" role="button" aria-label="Education card. Activate to see semester scores.">
+              <div class="flip-inner">
+                <div class="skill-card flip-face flip-front h-100 p-4">
+                  <i class="bi bi-mortarboard fs-1 text-primary"></i>
+                  <h4 class="mt-3">Education</h4>
+                  <ul class="list-unstyled text-secondary mb-3">
+                    <li><i class="bi bi-building me-2 text-primary"></i>Gupteshwor Mahadev Multiple Campus</li>
+                    <li><i class="bi bi-award me-2 text-primary"></i>CGPA: 3.80 / 4.00</li>
+                  </ul>
+                  <span class="degree-badge mb-3"><i class="bi bi-mortarboard-fill me-1"></i>Bachelor's Degree in Information Management</span>
+                  <span class="badge text-bg-primary">Academic Excellence</span>
+                  <small class="text-muted mt-2"><i class="bi bi-arrow-repeat me-1"></i>Tap to see semester scores</small>
+                </div>
+                <div class="skill-card flip-face flip-back h-100 p-4">
+                  <i class="bi bi-trophy fs-1 text-primary"></i>
+                  <h4 class="mt-3">Highest Scores</h4>
+                  <p class="text-secondary">Semester-wise CGPA achievements</p>
+                  <ul class="list-unstyled text-secondary mb-3">
+                    <li><i class="bi bi-calendar-check me-2 text-primary"></i>6th Semester: CGPA 3.90 / 4.00</li>
+                    <li><i class="bi bi-calendar-check me-2 text-primary"></i>8th Semester: CGPA 3.90 / 4.00</li>
+                  </ul>
+                  <span class="badge text-bg-success">Top Performer</span>
+                  <small class="text-muted mt-2"><i class="bi bi-arrow-repeat me-1"></i>Tap to go back</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="skill-card h-100 p-4">
+              <i class="bi bi-patch-check fs-1 text-primary"></i>
+              <h4 class="mt-3">Certifications</h4>
+              <p class="text-secondary">Industry-recognized credentials in networking.</p>
+              <ul class="list-unstyled text-secondary mb-3">
+                <li><i class="bi bi-check2-circle me-2 text-primary"></i>Cisco Certified Support Technician (CCST) Networking</li>
+              </ul>
+              <span class="badge text-bg-success">Certified</span>
+            </div>
+          </div>
+          <div class="col-lg-4 reveal">
+            <div class="skill-card h-100 p-4">
+              <i class="bi bi-briefcase fs-1 text-primary"></i>
+              <h4 class="mt-3">Experience</h4>
+              <p class="text-secondary">3-month internship at Nepal Telecom.</p>
+              <ul class="list-unstyled text-secondary mb-3">
+                <li><i class="bi bi-diagram-3 me-2 text-primary"></i>Networking and telecommunications exposure</li>
+                <li><i class="bi bi-people me-2 text-primary"></i>Professional workplace learning</li>
+              </ul>
+              <span class="badge text-bg-info">Internship Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white" id="courses">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <p class="text-primary fw-semibold text-uppercase small mb-2">Learning & Development</p>
+          <h2 class="display-5 fw-bold">Courses</h2>
+          <p class="text-secondary mx-auto" style="max-width: 650px;">
+            Additional courses completed to strengthen my programming and technical skills.
+          </p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-5 reveal">
+            <div class="skill-card h-100 p-4 text-center">
+              <i class="bi bi-filetype-py fs-1 text-primary"></i>
+              <h4 class="mt-3">Python Fundamentals</h4>
+              <p class="text-secondary">A 6 month course focused on Python programming fundamentals and practical coding practice.</p>
+              <span class="badge text-bg-primary">Course Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-light" id="skills">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <p class="text-primary fw-semibold text-uppercase small mb-2">My Expertise</p>
+          <h2 class="display-5 fw-bold">Skills & Technologies</h2>
+          <p class="text-secondary mx-auto" style="max-width: 650px;">
+            Technologies and tools I use across web, mobile, programming, and networking projects.
+          </p>
+        </div>
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="skill-card h-100 p-4">
+              <i class="bi bi-phone fs-1 text-primary"></i>
+              <h4 class="mt-3">Android Studio</h4>
+              <p class="text-secondary mb-3">Android application development and mobile UI implementation.</p>
+              <div class="progress" role="progressbar" aria-label="Android Studio skill" aria-valuenow="84" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 84%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="skill-card h-100 p-4">
+              <i class="bi bi-diagram-3 fs-1 text-primary"></i>
+              <h4 class="mt-3">Networking</h4>
+              <p class="text-secondary mb-3">Cisco Packet Tracer, subnetting, inter-VLAN routing, and SSH security.</p>
+              <div class="progress" role="progressbar" aria-label="Networking skill" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 86%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="skill-card h-100 p-4">
+              <i class="bi bi-shield-lock fs-1 text-primary"></i>
+              <h4 class="mt-3 mb-1">Kali Linux</h4>
+              <p class="text-secondary mb-3">Security Testing</p>
+              <div class="progress" role="progressbar" aria-label="Kali Linux skill" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="skill-card h-100 p-4">
+              <i class="bi bi-window-stack fs-1 text-primary"></i>
+              <h4 class="mt-3">Framework</h4>
+              <ul class="list-unstyled text-secondary mb-3">
+                <li><i class="bi bi-check2 text-primary me-2"></i>Laravel</li>
+                <li><i class="bi bi-check2 text-primary me-2"></i>Django</li>
+              </ul>
+              <div class="progress" role="progressbar" aria-label="Framework skill" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" style="width: 85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white" id="projects">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <p class="text-primary fw-semibold text-uppercase small mb-2">My Work</p>
+          <h2 class="display-5 fw-bold">Featured Projects</h2>
+          <p class="text-secondary mx-auto" style="max-width: 650px;">
+            Academic projects across web, mobile, and networking.
+          </p>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4 reveal" id="projectFilters">
+          <button class="btn btn-primary active" data-filter="all">All</button>
+          <button class="btn btn-outline-primary" data-filter="web">Web Apps</button>
+          <button class="btn btn-outline-primary" data-filter="mobile">Mobile Apps</button>
+          <button class="btn btn-outline-primary" data-filter="network">Networking</button>
+        </div>
+
+        <div class="row g-4" id="projectGrid">
+          <div class="col-md-6 col-lg-4 project-item" data-category="web">
+            <div class="project-card h-100">
+              <div class="project-preview bg-danger-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-droplet-half display-1 text-danger"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Blood Management System</h4>
+                  <span class="badge text-bg-danger">Web App</span>
+                </div>
+                <p class="text-secondary">An academic web project developed using PHP and JavaScript.</p>
+                <h5 class="fs-6 fw-semibold">Key Features</h5>
+                <ul class="list-unstyled small text-secondary mb-3">
+                  <li><i class="bi bi-check2 text-primary me-2"></i>Multi-role system (Admin, Donor, Patient)</li>
+                  <li><i class="bi bi-check2 text-primary me-2"></i>Real-time blood stock and donation tracking</li>
+                  <li><i class="bi bi-check2 text-primary me-2"></i>Blood request management and donor search</li>
+                </ul>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">PHP</span>
+                  <span class="badge rounded-pill text-bg-light border">JavaScript</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="mobile">
+            <div class="project-card h-100">
+              <div class="project-preview bg-success-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-phone display-1 text-success"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Student Management System</h4>
+                  <span class="badge text-bg-success">Mobile App</span>
+                </div>
+                <p class="text-secondary">An Android application built with Java for managing student information in an educational institution.</p>
+                <h5 class="fs-6 fw-semibold">Key Features</h5>
+                <ul class="list-unstyled small text-secondary mb-3">
+                  <li><i class="bi bi-check2 text-primary me-2"></i>User authentication</li>
+                  <li><i class="bi bi-check2 text-primary me-2"></i>Dashboard and CRUD operations for student records</li>
+                </ul>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">Android Studio</span>
+                  <span class="badge rounded-pill text-bg-light border">Java</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="web">
+            <div class="project-card h-100">
+              <div class="project-preview bg-primary-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-book display-1 text-primary"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Library Management System</h4>
+                  <span class="badge text-bg-primary">Web App</span>
+                </div>
+                <p class="text-secondary">A Laravel 12 library management system for administrators and students, supporting book cataloging, borrowing, and library operations.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">Laravel 12</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="web">
+            <div class="project-card h-100">
+              <div class="project-preview bg-secondary-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-person-badge display-1 text-secondary"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Employee Management System</h4>
+                  <span class="badge text-bg-secondary">Web App</span>
+                </div>
+                <p class="text-secondary">A secure employee management system built with Django and a responsive Bootstrap frontend, using Django Admin for administration.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">Django</span>
+                  <span class="badge rounded-pill text-bg-light border">Bootstrap</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="web">
+            <div class="project-card h-100">
+              <div class="project-preview bg-info-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-cart3 display-1 text-info"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Ecommerce Site</h4>
+                  <span class="badge text-bg-info">Web App</span>
+                </div>
+                <p class="text-secondary">A Django ecommerce site with Bootstrap that includes product listings, authentication, cart, checkout, orders, and admin management.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">Django</span>
+                  <span class="badge rounded-pill text-bg-light border">Bootstrap</span>
+                  <span class="badge rounded-pill text-bg-light border">SQLite</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="web">
+            <div class="project-card h-100">
+              <div class="project-preview bg-primary-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-shop display-1 text-primary"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Brl Greens</h4>
+                  <span class="badge text-bg-primary">Ecommerce</span>
+                </div>
+                <p class="text-secondary">An ecommerce website built with WordPress.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">WordPress</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="web">
+            <div class="project-card h-100">
+              <div class="project-preview bg-warning-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-list-check display-1 text-warning"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Todo List App</h4>
+                  <span class="badge text-bg-warning">Web App</span>
+                </div>
+                <p class="text-secondary">A Laravel 12 todo app built with Blade templates and MySQL for adding, editing, deleting, and completing tasks.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">Laravel 12</span>
+                  <span class="badge rounded-pill text-bg-light border">Blade</span>
+                  <span class="badge rounded-pill text-bg-light border">MySQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 project-item" data-category="network">
+            <div class="project-card h-100">
+              <div class="project-preview bg-warning-subtle d-flex align-items-center justify-content-center">
+                <i class="bi bi-diagram-3 display-1 text-warning"></i>
+              </div>
+              <div class="p-4">
+                <div class="d-flex justify-content-between align-items-start mb-2">
+                  <h4 class="mb-0">Cisco Network Design Project</h4>
+                  <span class="badge text-bg-warning">Networking</span>
+                </div>
+                <p class="text-secondary">A network design project completed using Cisco Packet Tracer.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <span class="badge rounded-pill text-bg-light border">Cisco Packet Tracer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-light" id="contact">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5 reveal">
+            <p class="text-primary fw-semibold text-uppercase small mb-2">Get In Touch</p>
+            <h2 class="display-5 fw-bold mb-4">Let's work together</h2>
+            <p class="text-secondary lead">
+               Send me a message and I'll get back to you soon.
+            </p>
+            <div class="contact-info mt-4">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="contact-icon"><i class="bi bi-envelope"></i></span>
+                <div>
+                  <strong>Email</strong>
+                  <p class="mb-0"><a href="mailto:sandeshbaral955@gmail.com" class="text-secondary text-decoration-none">sandeshbaral955@gmail.com</a></p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="contact-icon"><i class="bi bi-geo-alt"></i></span>
+                <div>
+                  <strong>Location</strong>
+                  <p class="mb-0 text-secondary">Pokhara, Gandaki, Nepal</p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <span class="contact-icon"><i class="bi bi-linkedin"></i></span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <p class="mb-0"><a href="https://www.linkedin.com/in/sandesh-baral-b6a40a365" target="_blank" rel="noopener" class="text-secondary text-decoration-none">www.linkedin.com/in/sandesh-baral-b6a40a365</a></p>
+                </div>
+              </div>
+              <div class="d-flex align-items-center gap-3">
+                <span class="contact-icon"><i class="bi bi-github"></i></span>
+                <div>
+                  <strong>GitHub</strong>
+                  <p class="mb-0"><a href="https://github.com/sandeshhbarall" target="_blank" rel="noopener" class="text-secondary text-decoration-none">github.com/sandeshhbarall</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <form id="contactForm" class="contact-form p-4 p-md-5 border rounded-4 bg-white shadow-sm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control form-control-lg" id="name" placeholder="Your name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control form-control-lg" id="email" placeholder="you@example.com" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" class="form-control form-control-lg" id="subject" placeholder="Project inquiry" required>
+                  <div class="invalid-feedback">Please enter a subject.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="5"  required></textarea>
+                  <div class="invalid-feedback">Please enter a message.</div>
+                </div>
+                <div class="col-12 d-flex align-items-center gap-3">
+                  <button type="submit" class="btn btn-primary btn-lg px-4">Send Message</button>
+                  <span id="formStatus" class="text-success fw-semibold"></span>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0">© <span id="year"></span> Sandesh Baral. All rights reserved.</p>
+      <div class="d-flex gap-3 fs-5">
+        <a href="https://github.com/sandeshhbarall" target="_blank" rel="noopener" class="text-white" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/sandesh-baral-b6a40a365" target="_blank" rel="noopener" class="text-white" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="mailto:sandeshbaral955@gmail.com" class="text-white" aria-label="Email"><i class="bi bi-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4 shadow" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
